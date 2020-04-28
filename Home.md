@@ -1,1 +1,1 @@
-Node.js + EJS + Express + Express Generator で開発するメモ
+Node.js + EJS + Express Generator で開発するメモ
